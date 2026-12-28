@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; connect-src 'self'; img-src data:">
+<link rel="icon" href="data:,">
+<title>Offline WASM qualification</title>
+<h1>Offline WASM qualification</h1>
+<pre id="report">RUNNING</pre>
+
+<script type="module">
+import { bind } from "./bridge.mjs";
+import { canonicalJSON } from "./corpus.mjs";
+import { runParity } from "./replay.mjs";
+
+const lines = [navigator.userAgent];
+
+async function load(path, type) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
+  return response[type]();
+}
+
+function assertOutput(actual, expected, id) {
+  if (canonicalJSON(actual) !== canonicalJSON(expected)) {
+    throw new Error(`Output mismatch: ${id}`);
+  }
+}
+
+try {
+  const bytes = await load(
+    "../target/wasm32-unknown-unknown/release/examples/budget_wasm.wasm", "arrayBuffer",
+  );
+  const digest = await crypto.subtle.digest("SHA-256", bytes);
+  lines.push("WASM SHA-256: " + Array.from(
+    new Uint8Array(digest), b => b.toString(16).padStart(2, "0"),
+  ).join(""));
+
+  const vectors = await load("../../tests/fixtures/budget_vectors.json", "text");
+  const corpus = await load("./corpus-v2.json", "json");
+  await runParity(await bind(bytes), vectors, corpus, assertOutput, line => lines.push(line));
+  lines.push("PASS: all 212 browser parity cases");
+  document.title = "PASS";
+} catch (error) {
+  lines.push("FAIL: " + error.stack);
+  document.title = "FAIL";
+}
+const report = lines.join("\n");
+document.querySelector("#report").textContent = report;
+if (location.hash === "#report") {
+  await fetch("/report", { method: "POST", body: report });
+}
+</script>
+</html>

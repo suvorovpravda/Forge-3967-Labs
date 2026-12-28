@@ -4,7 +4,7 @@
 - [x] Public JSON schema and strict parser contract ([#6](https://github.com/suvorovpravda/Forge-3967-Labs/issues/6)).
 - [x] Shared synthetic test vectors (`tests/fixtures/budget_vectors.json`) and Python runner ([#2](https://github.com/suvorovpravda/Forge-3967-Labs/issues/2)).
 - [x] Rust implementation using the same synthetic test vectors and bounded integer arithmetic ([`rust/README.md`](rust/README.md), [#1](https://github.com/suvorovpravda/Forge-3967-Labs/issues/1)): contributor macOS and independent Linux qualification completed; Windows reproduction ([#7](https://github.com/suvorovpravda/Forge-3967-Labs/issues/7)) pending.
-- [ ] WASM binding parity with the public reference; no network and deterministic outputs ([#11](https://github.com/suvorovpravda/Forge-3967-Labs/issues/11)).
+- [ ] Independent qualification of the [offline WASM binding](rust/wasm/README.md). Node and Chrome on macOS matched 24 decoded and 188 raw cases. Independent Linux replay covers the earlier draft at `2b971f2` ([#11](https://github.com/suvorovpravda/Forge-3967-Labs/issues/11)).
 - [ ] Optional standalone accessible mobile interface: Elyx tokens, keyboard navigation, explicit currency labels.
 - [x] Version 1 raw Python CLI conformance bank: 26 synthetic byte cases, deterministic JSON reporting, independently checked with 11 mutations ([PR #12](https://github.com/suvorovpravda/Forge-3967-Labs/pull/12)).
 - [x] Seeded independent oracle and reusable CLI adapter/report contract ([PR #13](https://github.com/suvorovpravda/Forge-3967-Labs/pull/13), [#4](https://github.com/suvorovpravda/Forge-3967-Labs/issues/4) closed): 188 cases qualified independently on Python and real pinned native Rust/Linux; WASM and Windows remain separate qualification gates.

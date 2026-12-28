@@ -1,0 +1,2 @@
+2b2a210752f19ff83cb02101833f0da97a9e500dfc4750fe75db35cefe2f16ce  target/wasm32-unknown-unknown/release/examples/budget_wasm.wasm
+2b2a210752f19ff83cb02101833f0da97a9e500dfc4750fe75db35cefe2f16ce  target/wasm32-unknown-unknown/release/examples/budget_wasm.wasm

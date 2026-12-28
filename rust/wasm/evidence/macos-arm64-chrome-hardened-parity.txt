@@ -1,0 +1,237 @@
+Source commit: 01333a54f8c507bbf43df20862f895d91b479b7ab241a17475ce9c59ff9baf73
+macOS 27.3.1 (26C91) arm64
+Google Chrome 159.0.8154.113 (headless, fresh profile)
+Rust/Cargo 1.101.0, rustup 1.29.1, Node 26.8.1, Python 3.15.2, Git 2.55.0
+Build: wasm32-unknown-unknown, BUILD_STD=1, locked and offline
+
+From the source commit root with cached tools and dependencies:
+export RUSTUP_AUTO_INSTALL=0 CARGO_NET_OFFLINE=true
+export CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+"$CHROME" --version
+(cd rust && BUILD_STD=1 sh wasm/build.sh)
+shasum -a 256 rust/target/wasm32-unknown-unknown/release/examples/budget_wasm.wasm
+corpus=$(mktemp)
+python3 tests/test_cli_conformance.py --corpus-version 2 --export-corpus > "$corpus"
+node rust/wasm/chrome.test.mjs < "$corpus"
+rm "$corpus"
+
+NetLog: 8 loopback HTTP requests, 0 external HTTP sends
+TCP writes: 9 loopback, 0 other. UDP connects: 1, 0 sends
+Chrome background jobs blocked at name resolution: 4
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
+WASM SHA-256: 2b2a210752f19ff83cb02101833f0da97a9e500dfc4750fe75db35cefe2f16ce
+decoded empty_one_year pass
+decoded empty_three_years pass
+decoded eur_known_one_year pass
+decoded chf_multi_row_three_years pass
+decoded zero_minor_is_complete pass
+decoded unknown_one_time_and_monthly pass
+decoded mixed_eur_chf_sorted_buckets_three_years pass
+decoded max_amount_bounded_three_years pass
+decoded reject_invalid_years_two reject
+decoded reject_years_bool reject
+decoded reject_years_float reject
+decoded reject_years_string reject
+decoded reject_rows_not_list reject
+decoded reject_row_not_object reject
+decoded reject_row_missing_minor reject
+decoded reject_row_extra_field reject
+decoded reject_unsupported_currency reject
+decoded reject_unsupported_kind reject
+decoded reject_negative_minor reject
+decoded reject_over_max_minor reject
+decoded reject_float_minor reject
+decoded reject_integral_float_minor reject
+decoded reject_bool_minor reject
+decoded reject_string_minor reject
+decoded 24 matched, 8 accepted, 16 rejected
+raw-v2 empty pass
+raw-v2 exact-byte-limit pass
+raw-v2 over-byte-limit reject
+raw-v2 duplicate-key reject
+raw-v2 invalid-utf8 reject
+raw-v2 utf8-bom reject
+raw-v2 malformed-json reject
+raw-v2 decimal-integer reject
+raw-v2 exponent-integer reject
+raw-v2 boolean-amount reject
+raw-v2 string-amount reject
+raw-v2 null-amount pass
+raw-v2 zero-amount pass
+raw-v2 extra-field reject
+raw-v2 missing-field reject
+raw-v2 unsupported-currency reject
+raw-v2 unsupported-kind reject
+raw-v2 non-array reject
+raw-v2 non-object-row reject
+raw-v2 negative-amount reject
+raw-v2 over-amount-limit reject
+raw-v2 max-rows-and-amount-1y pass
+raw-v2 max-rows-and-amount-3y pass
+raw-v2 over-row-limit reject
+raw-v2 currency-and-unknown-1y pass
+raw-v2 currency-and-unknown-3y pass
+raw-v2 escaped-duplicate-key reject
+raw-v2 negative-zero pass
+raw-v2 seed-00-original-1y pass
+raw-v2 seed-00-original-3y pass
+raw-v2 seed-00-reversed-1y pass
+raw-v2 seed-00-reversed-3y pass
+raw-v2 seed-00-eur-only-1y pass
+raw-v2 seed-00-eur-only-3y pass
+raw-v2 seed-00-chf-only-1y pass
+raw-v2 seed-00-chf-only-3y pass
+raw-v2 seed-00-unknown-to-zero-1y pass
+raw-v2 seed-00-unknown-to-zero-3y pass
+raw-v2 seed-01-original-1y pass
+raw-v2 seed-01-original-3y pass
+raw-v2 seed-01-reversed-1y pass
+raw-v2 seed-01-reversed-3y pass
+raw-v2 seed-01-eur-only-1y pass
+raw-v2 seed-01-eur-only-3y pass
+raw-v2 seed-01-chf-only-1y pass
+raw-v2 seed-01-chf-only-3y pass
+raw-v2 seed-01-unknown-to-zero-1y pass
+raw-v2 seed-01-unknown-to-zero-3y pass
+raw-v2 seed-02-original-1y pass
+raw-v2 seed-02-original-3y pass
+raw-v2 seed-02-reversed-1y pass
+raw-v2 seed-02-reversed-3y pass
+raw-v2 seed-02-eur-only-1y pass
+raw-v2 seed-02-eur-only-3y pass
+raw-v2 seed-02-chf-only-1y pass
+raw-v2 seed-02-chf-only-3y pass
+raw-v2 seed-02-unknown-to-zero-1y pass
+raw-v2 seed-02-unknown-to-zero-3y pass
+raw-v2 seed-03-original-1y pass
+raw-v2 seed-03-original-3y pass
+raw-v2 seed-03-reversed-1y pass
+raw-v2 seed-03-reversed-3y pass
+raw-v2 seed-03-eur-only-1y pass
+raw-v2 seed-03-eur-only-3y pass
+raw-v2 seed-03-chf-only-1y pass
+raw-v2 seed-03-chf-only-3y pass
+raw-v2 seed-03-unknown-to-zero-1y pass
+raw-v2 seed-03-unknown-to-zero-3y pass
+raw-v2 seed-04-original-1y pass
+raw-v2 seed-04-original-3y pass
+raw-v2 seed-04-reversed-1y pass
+raw-v2 seed-04-reversed-3y pass
+raw-v2 seed-04-eur-only-1y pass
+raw-v2 seed-04-eur-only-3y pass
+raw-v2 seed-04-chf-only-1y pass
+raw-v2 seed-04-chf-only-3y pass
+raw-v2 seed-04-unknown-to-zero-1y pass
+raw-v2 seed-04-unknown-to-zero-3y pass
+raw-v2 seed-05-original-1y pass
+raw-v2 seed-05-original-3y pass
+raw-v2 seed-05-reversed-1y pass
+raw-v2 seed-05-reversed-3y pass
+raw-v2 seed-05-eur-only-1y pass
+raw-v2 seed-05-eur-only-3y pass
+raw-v2 seed-05-chf-only-1y pass
+raw-v2 seed-05-chf-only-3y pass
+raw-v2 seed-05-unknown-to-zero-1y pass
+raw-v2 seed-05-unknown-to-zero-3y pass
+raw-v2 seed-06-original-1y pass
+raw-v2 seed-06-original-3y pass
+raw-v2 seed-06-reversed-1y pass
+raw-v2 seed-06-reversed-3y pass
+raw-v2 seed-06-eur-only-1y pass
+raw-v2 seed-06-eur-only-3y pass
+raw-v2 seed-06-chf-only-1y pass
+raw-v2 seed-06-chf-only-3y pass
+raw-v2 seed-06-unknown-to-zero-1y pass
+raw-v2 seed-06-unknown-to-zero-3y pass
+raw-v2 seed-07-original-1y pass
+raw-v2 seed-07-original-3y pass
+raw-v2 seed-07-reversed-1y pass
+raw-v2 seed-07-reversed-3y pass
+raw-v2 seed-07-eur-only-1y pass
+raw-v2 seed-07-eur-only-3y pass
+raw-v2 seed-07-chf-only-1y pass
+raw-v2 seed-07-chf-only-3y pass
+raw-v2 seed-07-unknown-to-zero-1y pass
+raw-v2 seed-07-unknown-to-zero-3y pass
+raw-v2 seed-08-original-1y pass
+raw-v2 seed-08-original-3y pass
+raw-v2 seed-08-reversed-1y pass
+raw-v2 seed-08-reversed-3y pass
+raw-v2 seed-08-eur-only-1y pass
+raw-v2 seed-08-eur-only-3y pass
+raw-v2 seed-08-chf-only-1y pass
+raw-v2 seed-08-chf-only-3y pass
+raw-v2 seed-08-unknown-to-zero-1y pass
+raw-v2 seed-08-unknown-to-zero-3y pass
+raw-v2 seed-09-original-1y pass
+raw-v2 seed-09-original-3y pass
+raw-v2 seed-09-reversed-1y pass
+raw-v2 seed-09-reversed-3y pass
+raw-v2 seed-09-eur-only-1y pass
+raw-v2 seed-09-eur-only-3y pass
+raw-v2 seed-09-chf-only-1y pass
+raw-v2 seed-09-chf-only-3y pass
+raw-v2 seed-09-unknown-to-zero-1y pass
+raw-v2 seed-09-unknown-to-zero-3y pass
+raw-v2 seed-10-original-1y pass
+raw-v2 seed-10-original-3y pass
+raw-v2 seed-10-reversed-1y pass
+raw-v2 seed-10-reversed-3y pass
+raw-v2 seed-10-eur-only-1y pass
+raw-v2 seed-10-eur-only-3y pass
+raw-v2 seed-10-chf-only-1y pass
+raw-v2 seed-10-chf-only-3y pass
+raw-v2 seed-10-unknown-to-zero-1y pass
+raw-v2 seed-10-unknown-to-zero-3y pass
+raw-v2 seed-11-original-1y pass
+raw-v2 seed-11-original-3y pass
+raw-v2 seed-11-reversed-1y pass
+raw-v2 seed-11-reversed-3y pass
+raw-v2 seed-11-eur-only-1y pass
+raw-v2 seed-11-eur-only-3y pass
+raw-v2 seed-11-chf-only-1y pass
+raw-v2 seed-11-chf-only-3y pass
+raw-v2 seed-11-unknown-to-zero-1y pass
+raw-v2 seed-11-unknown-to-zero-3y pass
+raw-v2 seed-12-original-1y pass
+raw-v2 seed-12-original-3y pass
+raw-v2 seed-12-reversed-1y pass
+raw-v2 seed-12-reversed-3y pass
+raw-v2 seed-12-eur-only-1y pass
+raw-v2 seed-12-eur-only-3y pass
+raw-v2 seed-12-chf-only-1y pass
+raw-v2 seed-12-chf-only-3y pass
+raw-v2 seed-12-unknown-to-zero-1y pass
+raw-v2 seed-12-unknown-to-zero-3y pass
+raw-v2 seed-13-original-1y pass
+raw-v2 seed-13-original-3y pass
+raw-v2 seed-13-reversed-1y pass
+raw-v2 seed-13-reversed-3y pass
+raw-v2 seed-13-eur-only-1y pass
+raw-v2 seed-13-eur-only-3y pass
+raw-v2 seed-13-chf-only-1y pass
+raw-v2 seed-13-chf-only-3y pass
+raw-v2 seed-13-unknown-to-zero-1y pass
+raw-v2 seed-13-unknown-to-zero-3y pass
+raw-v2 seed-14-original-1y pass
+raw-v2 seed-14-original-3y pass
+raw-v2 seed-14-reversed-1y pass
+raw-v2 seed-14-reversed-3y pass
+raw-v2 seed-14-eur-only-1y pass
+raw-v2 seed-14-eur-only-3y pass
+raw-v2 seed-14-chf-only-1y pass
+raw-v2 seed-14-chf-only-3y pass
+raw-v2 seed-14-unknown-to-zero-1y pass
+raw-v2 seed-14-unknown-to-zero-3y pass
+raw-v2 seed-15-original-1y pass
+raw-v2 seed-15-original-3y pass
+raw-v2 seed-15-reversed-1y pass
+raw-v2 seed-15-reversed-3y pass
+raw-v2 seed-15-eur-only-1y pass
+raw-v2 seed-15-eur-only-3y pass
+raw-v2 seed-15-chf-only-1y pass
+raw-v2 seed-15-chf-only-3y pass
+raw-v2 seed-15-unknown-to-zero-1y pass
+raw-v2 seed-15-unknown-to-zero-3y pass
+raw-v2 188 matched, 169 accepted, 19 rejected
+PASS: all 212 browser parity cases

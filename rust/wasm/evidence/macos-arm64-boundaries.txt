@@ -1,0 +1,17 @@
+PASS no runtime imports
+PASS exact ABI capacity
+PASS valid empty input
+PASS malformed JSON
+PASS invalid UTF-8
+PASS zero-length input
+PASS exact byte limit
+PASS oversized input
+PASS direct ABI oversized length
+PASS direct ABI maximum unsigned length
+PASS invalid durations
+PASS invalid input type
+PASS recovery after rejection
+PASS 10000 repeated calls
+WASM memory bytes: 1441792 -> 1441792
+PASS ABI memory stability after warmup
+15 boundary tests passed
