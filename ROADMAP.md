@@ -15,4 +15,12 @@
 
 Initial [Python CLI timing harness](bench/README.md) for #14 covers three fixed workloads; library, Rust, RSS and independent review remain separate.
 
+## Current contribution programme / Programme actuel
+
+- [#22 seven coordinated missions / sept missions coordonnées](https://github.com/suvorovpravda/Forge-3967-Labs/issues/22): start with independent reproduction, accessible UI and offline WASM qualification; next, performance and document-evidence review.
+- [ ] [#20 local dependency and licence inventory](https://github.com/suvorovpravda/Forge-3967-Labs/issues/20), proposed documentation/security sandbox with fictional fixtures, no automatic downloads.
+- [ ] [#21 synthetic file-bundle integrity](https://github.com/suvorovpravda/Forge-3967-Labs/issues/21), proposed independent educational lab, no real backups or authenticity claims.
+
+Each contribution needs a focused branch, reproducible observed results, negative tests and independent review. No other repository access, automatic merging or deployment.
+
 No deadlines or production promises are implied. All data in this public lab are synthetic.
