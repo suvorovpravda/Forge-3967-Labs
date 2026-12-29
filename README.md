@@ -18,11 +18,14 @@ An open collaboration space for small, verifiable, local-first software componen
 | Quality & security | Edge cases, strict input validation, reproducible regression tests, dependency review. |
 | Docs & localization | Clear examples and documentation in French and English. |
 
+**Contribution programme / Programme de contributions:** [choose your mission / choisir sa mission (#22)](https://github.com/suvorovpravda/Forge-3967-Labs/issues/22). Seven open workstreams, ordered by priority; coordinate before overlapping work.
+
 **Open work / Missions ouvertes** (choose a topic and coordinate in its issue):
 
 - [#3 accessible mobile preview](https://github.com/suvorovpravda/Forge-3967-Labs/issues/3).
 - [#7 cross-platform reproduction](https://github.com/suvorovpravda/Forge-3967-Labs/issues/7), [#11 offline WASM and independent parity](https://github.com/suvorovpravda/Forge-3967-Labs/issues/11).
 - [#14 reproducible offline performance](https://github.com/suvorovpravda/Forge-3967-Labs/issues/14), [#15 synthetic document evidence validator](https://github.com/suvorovpravda/Forge-3967-Labs/issues/15).
+- [#20 offline dependency and licence inventory](https://github.com/suvorovpravda/Forge-3967-Labs/issues/20), [#21 synthetic file-bundle integrity](https://github.com/suvorovpravda/Forge-3967-Labs/issues/21). Both are proposed independent educational labs; neither is implemented yet.
 
 Completed: #1 native Rust, #2 shared vectors, #4 validation and edge cases, #5 [bilingual contributor onboarding](CONTRIBUTING.md) ([PR #16](https://github.com/suvorovpravda/Forge-3967-Labs/pull/16)), #6 JSON contract. Please coordinate in the open issue before starting overlapping work. / Missions terminées : moteur Rust natif, vecteurs, cas limites, guide contributeur bilingue et contrat JSON ; voir les tickets ouverts.
 
