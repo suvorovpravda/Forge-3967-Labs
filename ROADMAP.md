@@ -1,6 +1,6 @@
 <h1 align="center">Feuille de route publique / Public roadmap</h1>
 
-<p align="center"><strong>FORGE 3967 Labs</strong> · laboratoire public, local et hors ligne, sur données fictives<br>Public, local-first, offline laboratory using synthetic data</p>
+<p align="center"><strong>Ardoise Forge Labs</strong> · laboratoire public, local et hors ligne, sur données fictives<br>Public, local-first, offline laboratory using synthetic data</p>
 
 <p align="center">
   <a href="#légende">Légende</a> ·
@@ -17,6 +17,8 @@
 <a id="légende"></a>
 
 ## 🔖 Légende des statuts / Status legend
+
+Ardoise Forge Labs est le pôle public de contribution d’Ardoise & Associés. Les missions de cette feuille de route concernent uniquement le laboratoire autonome sur données fictives ; les systèmes internes et la recherche privée sont distincts. / Ardoise Forge Labs is the public contribution area of Ardoise & Associés. This roadmap covers only the standalone synthetic-data laboratory; internal systems and private research are separate.
 
 | Statut / Status | Sens / Meaning |
 |---|---|

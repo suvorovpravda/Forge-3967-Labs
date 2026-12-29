@@ -1,4 +1,4 @@
-<h1 align="center">FORGE 3967 Labs</h1>
+<h1 align="center">Ardoise Forge Labs</h1>
 
 <p align="center"><strong>Construire. Moderniser. Pérenniser.</strong><br><strong>Build. Modernize. Sustain.</strong></p>
 
@@ -20,12 +20,28 @@
 
 ## 👋 Bienvenue / Welcome
 
-**FR.** FORGE 3967 Labs est un laboratoire public de logiciels **locaux, sobres et vérifiables**. On y construit de petits composants indépendants : calculs prévisibles, interfaces accessibles, contrôles reproductibles et documentation claire. Tout fonctionne sur votre machine, avec des données entièrement fictives, sans compte ni service externe.
+**FR.** Ardoise Forge Labs est un laboratoire public de logiciels **locaux, sobres et vérifiables**. On y construit de petits composants indépendants : calculs prévisibles, interfaces accessibles, contrôles reproductibles et documentation claire. Tout fonctionne sur votre machine, avec des données entièrement fictives, sans compte ni service externe.
 
-**EN.** FORGE 3967 Labs is a public laboratory for **local-first, lean and verifiable software**. We build small independent components: predictable computation, accessible interfaces, reproducible checks and clear documentation. Everything runs on your own machine, with entirely invented data, no account and no external service.
+**EN.** Ardoise Forge Labs is a public laboratory for **local-first, lean and verifiable software**. We build small independent components: predictable computation, accessible interfaces, reproducible checks and clear documentation. Everything runs on your own machine, with entirely invented data, no account and no external service.
 
 > [!NOTE]
 > **Laboratoire uniquement / Sandbox only.** Les exemples utilisent des données inventées. Ce n'est ni un produit déployé, ni un devis, ni un service financier. Ce dépôt a son propre historique de sources indépendant. / The examples use invented data. This is not a deployed product, a customer quote, or a financial service. This project has its own independent source history.
+
+## Organisation / Organization
+
+**FR.** Ardoise & Associés est le cabinet. Ardoise Studio désigne son site et ses interfaces destinées aux utilisateurs. **Ardoise Forge Labs** est l’espace public et indépendant de contribution : des briques autonomes, des données fictives, des missions limitées et des critères vérifiables. Les systèmes internes, postes de travail, agents, données et travaux de recherche privés ne font pas partie du dépôt public. Les deux périmètres restent séparés.
+
+**EN.** Ardoise & Associés is the firm. Ardoise Studio is its user-facing website and interfaces. **Ardoise Forge Labs** is the independent public contribution space: standalone components, synthetic data, bounded missions and verifiable criteria. Internal systems, workstations, agents, data and private research are outside this public repository. The two scopes remain separate.
+
+```mermaid
+flowchart TB
+  A["Ardoise & Associés · cabinet / firm"]
+  A --> S["Ardoise Studio · site / website"]
+  A --> L["Ardoise Forge Labs · contributions publiques / public"]
+  A --> P["Systèmes et R&D internes / internal systems & R&D"]
+```
+
+**FR.** Le nom public est désormais Ardoise Forge Labs ; l’adresse historique du dépôt reste inchangée pour préserver les liens, forks et contributions. / **EN.** The public name is now Ardoise Forge Labs; the historical repository address remains unchanged to preserve links, forks and contributions.
 
 ## 🧭 Sommaire / Contents
 
