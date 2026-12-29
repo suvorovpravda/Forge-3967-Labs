@@ -1,4 +1,53 @@
-# Public roadmap / Feuille de route
+<h1 align="center">Feuille de route publique / Public roadmap</h1>
+
+<p align="center"><strong>FORGE 3967 Labs</strong> · laboratoire public, local et hors ligne, sur données fictives<br>Public, local-first, offline laboratory using synthetic data</p>
+
+<p align="center">
+  <a href="#légende">Légende</a> ·
+  <a href="#phases-et-priorités">Phases</a> ·
+  <a href="#état-mesuré-et-preuves">État mesuré</a> ·
+  <a href="#programme-actuel">Programme</a> ·
+  <a href="#faq">FAQ</a> ·
+  <a href="README.md">README</a> ·
+  <a href="CONTRIBUTING.md">Guide</a>
+</p>
+
+---
+
+<a id="légende"></a>
+
+## 🔖 Légende des statuts / Status legend
+
+| Statut / Status | Sens / Meaning |
+|---|---|
+| ✅ **Fait / Done** | Intégré et vérifié, avec la preuve citée (ticket, PR ou guide). / Merged and verified, with the cited evidence. |
+| 🧪 **Candidat / Candidate** | Travail proposé dans une PR non fusionnée ; rien n'est acquis avant revue indépendante. / Work proposed in an unmerged PR; nothing is settled before independent review. |
+| ❔ **Non vérifié / Unverified** | Pas encore reproduit ou qualifié ; ne pas le présenter comme acquis. / Not yet reproduced or qualified; do not present it as established. |
+| 📝 **Proposé / Proposed** | Tâche décrite, pas encore commencée ni implémentée. / Task described, not started or implemented. |
+
+<a id="phases-et-priorités"></a>
+
+## 🗺️ Phases et priorités / Phases and priorities
+
+```mermaid
+flowchart LR
+  P1["Phase 1 · Socle<br/>Foundation<br/>✅ fait / done"] --> P2["Phase 2 · Qualification<br/>WASM, Windows, macOS<br/>🧪 candidat, ❔ non vérifié"]
+  P2 --> P3["Phase 3 · Mesure et preuves<br/>Measurement and evidence<br/>✅ premières tranches<br/>suite ouverte"]
+  P3 --> P4["Phase 4 · Nouveaux laboratoires<br/>New labs #20, #21<br/>📝 proposés"]
+```
+
+| Phase | Priorité | Contenu / Content | Statut / Status |
+|---|---|---|---|
+| 1. Socle / Foundation | Terminée | Exemple de budget fictif, contrat JSON, vecteurs partagés, moteur Rust natif, conformité CLI, guide bilingue. / Synthetic budget example, JSON contract, shared vectors, native Rust engine, CLI conformance, bilingual guide. | ✅ Fait / Done |
+| 2. Qualification | 1 | Parité WASM hors ligne ([#11](https://github.com/suvorovpravda/Forge-3967-Labs/issues/11)), reproduction Windows et macOS ([#7](https://github.com/suvorovpravda/Forge-3967-Labs/issues/7)), maquette mobile accessible ([#3](https://github.com/suvorovpravda/Forge-3967-Labs/issues/3)). | 🧪 Candidat pour WASM (PR #19) ; ❔ non vérifié pour Windows et macOS ; 📝 proposé pour #3 |
+| 3. Mesure et preuves | 2 | Banc de mesure ([#14](https://github.com/suvorovpravda/Forge-3967-Labs/issues/14)), preuves documentaires fictives ([#15](https://github.com/suvorovpravda/Forge-3967-Labs/issues/15)), inventaire des dépendances et licences ([#20](https://github.com/suvorovpravda/Forge-3967-Labs/issues/20)). | ✅ Premières tranches de #14 et #15 ; suites ouvertes ; 📝 #20 proposé |
+| 4. Nouveaux laboratoires | 3 | Intégrité de lots de fichiers fictifs ([#21](https://github.com/suvorovpravda/Forge-3967-Labs/issues/21)). | 📝 Proposé / Proposed |
+
+<a id="état-mesuré-et-preuves"></a>
+
+## ✅ État mesuré et preuves / Measured status and evidence
+
+Les formulations historiques ci-dessous sont conservées telles quelles. / The historical wording below is preserved as is.
 
 - [x] Independent synthetic budget example, local Python unit tests, MIT license, contributor guide.
 - [x] Public JSON schema and strict parser contract ([#6](https://github.com/suvorovpravda/Forge-3967-Labs/issues/6)).
@@ -15,4 +64,122 @@
 
 Initial [Python CLI timing harness](bench/README.md) for #14 covers three fixed workloads; library, Rust, RSS and independent review remain separate.
 
+### Lecture des statuts / Status reading
+
+| Élément / Item | Statut / Status | Preuve / Evidence |
+|---|---|---|
+| Socle Python, contrat JSON, vecteurs, guide bilingue | ✅ Fait | #6, #2, #5, [PR #16](https://github.com/suvorovpravda/Forge-3967-Labs/pull/16) |
+| Moteur Rust natif | ✅ Fait sous macOS (contributeur) et Linux (indépendant) ; ❔ Windows | [`rust/README.md`](rust/README.md), [PR #10](https://github.com/suvorovpravda/Forge-3967-Labs/pull/10) |
+| Conformité CLI v1 et v2 | ✅ Fait sous Linux | [PR #12](https://github.com/suvorovpravda/Forge-3967-Labs/pull/12), [PR #13](https://github.com/suvorovpravda/Forge-3967-Labs/pull/13) |
+| Parité WASM | 🧪 Candidat : [PR #19](https://github.com/suvorovpravda/Forge-3967-Labs/pull/19) en brouillon, non fusionnée | [#11](https://github.com/suvorovpravda/Forge-3967-Labs/issues/11) |
+| Reproduction Windows et macOS indépendante | ❔ Non vérifié | [#7](https://github.com/suvorovpravda/Forge-3967-Labs/issues/7) |
+| Maquette mobile accessible | 📝 Proposé | [#3](https://github.com/suvorovpravda/Forge-3967-Labs/issues/3) |
+| Banc de mesure | ✅ Première tranche Python CLI ([PR #18](https://github.com/suvorovpravda/Forge-3967-Labs/pull/18)) ; suite ouverte | [`bench/README.md`](bench/README.md), [#14](https://github.com/suvorovpravda/Forge-3967-Labs/issues/14) |
+| Preuves documentaires fictives | ✅ Première tranche ([PR #17](https://github.com/suvorovpravda/Forge-3967-Labs/pull/17)) ; qualification complémentaire séparée | [`labs/document-evidence/README.md`](labs/document-evidence/README.md), [#15](https://github.com/suvorovpravda/Forge-3967-Labs/issues/15) |
+| Inventaire des dépendances et licences | 📝 Proposé | [#20](https://github.com/suvorovpravda/Forge-3967-Labs/issues/20) |
+| Intégrité de lots de fichiers fictifs | 📝 Proposé | [#21](https://github.com/suvorovpravda/Forge-3967-Labs/issues/21) |
+
+<details>
+<summary><strong>Chiffres publics de référence / Public reference figures</strong></summary>
+
+| Mesure / Measure | Valeur / Value | Source |
+|---|---|---|
+| Tests Rust natifs / Native Rust tests | 28, dont 24 vecteurs partagés / including 24 shared vectors | [PR #10](https://github.com/suvorovpravda/Forge-3967-Labs/pull/10), [`rust/README.md`](rust/README.md) |
+| Contrôles de parité CLI / CLI parity controls | 28 | [PR #10](https://github.com/suvorovpravda/Forge-3967-Labs/pull/10) |
+| Tests Python | 21 | [PR #13](https://github.com/suvorovpravda/Forge-3967-Labs/pull/13), [PR #16](https://github.com/suvorovpravda/Forge-3967-Labs/pull/16) |
+| Corpus brut v1 / Raw corpus v1 | 26 cas, 11 mutations / 26 cases, 11 mutations | [PR #12](https://github.com/suvorovpravda/Forge-3967-Labs/pull/12) |
+| Corpus brut v2 / Raw corpus v2 | 188 cas (169 acceptés, 19 rejetés), graine 3967, 16 groupes, cinq variantes, deux durées / 188 cases (169 accepted, 19 rejected), seed 3967, 16 row banks, five variants, two durations | [README](README.md#laboratoires) |
+| Empreinte de la banque v2 / v2 bank digest | `c07d934c361274c19618c76cc4e5fb1668f110ce6c17de19988e7e12a6803b1d` | [README](README.md#laboratoires) |
+| Versions qualifiées / Qualified versions | Python 3.12.16 et 3.13.5 ; Git 2.56.1/SHA-256 | [PR #13](https://github.com/suvorovpravda/Forge-3967-Labs/pull/13), [PR #16](https://github.com/suvorovpravda/Forge-3967-Labs/pull/16) |
+| Preuves documentaires / Document evidence | 12 documents fictifs, 23 tests / 12 invented documents, 23 tests | [`labs/document-evidence/README.md`](labs/document-evidence/README.md) |
+| Banc de mesure / Timing harness | 3 charges fixes / 3 fixed workloads | [`bench/README.md`](bench/README.md) |
+
+</details>
+
+<details>
+<summary><strong>Commandes de vérification / Verification commands</strong></summary>
+
+Depuis la racine du dépôt, hors ligne, bibliothèque standard Python uniquement. / From the repository root, offline, Python standard library only.
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 budget_lab.py examples/synthetic.json --years 1
+python3 budget_lab.py examples/synthetic.json --years 3
+python3 tests/test_cli_conformance.py
+python3 tests/test_cli_conformance.py --corpus-version 2
+python3 tests/test_cli_conformance.py --corpus-version 2 --export-corpus > conformance-corpus.json
+# After building the pinned native executable locally as documented in rust/README.md:
+python3 tests/test_cli_conformance.py --corpus-version 2 --rust-cli rust/target/release/budget-lab
+python3 -B bench/cli_timing.py --samples 5 --timeout 1
+```
+
+Résultats attendus des exemples de budget : voir le tableau du [guide de contribution](CONTRIBUTING.md). La réussite des tests Python ne démontre pas à elle seule la parité Rust, WASM ou multiplateforme. / Expected budget example results: see the table in the contribution guide. Passing Python tests alone does not prove Rust, WASM or cross-platform parity.
+
+</details>
+
+<a id="programme-actuel"></a>
+
+## 📋 Programme actuel / Current contribution programme
+
+- [#22 seven coordinated missions / sept missions coordonnées](https://github.com/suvorovpravda/Forge-3967-Labs/issues/22): start with independent reproduction, accessible UI and offline WASM qualification; next, performance and document-evidence review.
+- [ ] [#20 local dependency and licence inventory](https://github.com/suvorovpravda/Forge-3967-Labs/issues/20), proposed documentation/security sandbox with fictional fixtures, no automatic downloads.
+- [ ] [#21 synthetic file-bundle integrity](https://github.com/suvorovpravda/Forge-3967-Labs/issues/21), proposed independent educational lab, no real backups or authenticity claims.
+
+Le tableau détaillé des sept missions (besoin, livrable, recette, risque de doublon) est dans le [README](README.md#missions-ouvertes). / The detailed table of the seven missions is in the README.
+
+Each contribution needs a focused branch, reproducible observed results, negative tests and independent review. No other repository access, automatic merging or deployment.
+
 No deadlines or production promises are implied. All data in this public lab are synthetic.
+
+<a id="faq"></a>
+
+## ❓ FAQ
+
+<details>
+<summary><strong>Comment choisir une mission ? / How do I choose a mission?</strong></summary>
+
+Consultez le programme [#22](https://github.com/suvorovpravda/Forge-3967-Labs/issues/22) et le [tableau des missions](README.md#missions-ouvertes). Débutants : #7 ou #20. Commentez le ticket avant de commencer. / See programme #22 and the mission table. Beginners: #7 or #20. Comment on the issue before starting.
+
+</details>
+
+<details>
+<summary><strong>Puis-je contribuer sans coder ? / Can I contribute without coding?</strong></summary>
+
+Oui : un rapport de reproduction (#7), une relecture de documentation, une traduction ou une contre-recette indépendante sont utiles. / Yes: a reproduction report (#7), a documentation review, a translation or an independent counter-review are useful.
+
+</details>
+
+<details>
+<summary><strong>Quelles données puis-je utiliser ? / What data may I use?</strong></summary>
+
+Uniquement des données fictives ou générées. Ne publiez pas de vraies factures, de noms, de clés, de détails de réseaux privés ni de fichiers d'un employeur ou d'un client. Les captures ne doivent contenir ni nom d'utilisateur, ni chemin personnel, ni secret. / Only synthetic or generated data. Do not publish real invoices, names, keys, private network details or files from an employer or client. Screenshots must not contain usernames, personal paths or secrets.
+
+</details>
+
+<details>
+<summary><strong>Comment se passe la revue ? / How does review work?</strong></summary>
+
+Une revue indépendante vérifie le contrat, les tests négatifs, la sécurité des entrées, l'accès réseau, les dépendances et licences, et la reproductibilité. Les écarts se corrigent sur la même PR. Aucune fusion automatique : la décision revient au mainteneur. / An independent review checks the contract, negative tests, input safety, network access, dependencies and licences, and reproducibility. Gaps are fixed on the same PR. No automatic merge: the maintainer decides.
+
+</details>
+
+<details>
+<summary><strong>La contribution est-elle rémunérée ? / Is contribution paid?</strong></summary>
+
+Non. Aucun travail rémunéré, droit d'accès, lien d'affiliation ni fusion n'est promis. / No. No paid work, access rights, affiliation or merge is promised.
+
+</details>
+
+<details>
+<summary><strong>Comment signaler un problème de sécurité ? / How do I report a security concern?</strong></summary>
+
+Un problème impliquant des informations privées ou sensibles se signale par le contact du site officiel, sans le publier dans un ticket public. Voir le [guide de contribution](CONTRIBUTING.md). / A concern involving private or sensitive information is reported through the official website contact route, not in a public issue. See the contribution guide.
+
+</details>
+
+<details>
+<summary><strong>Sous quelle licence ? / Under which licence?</strong></summary>
+
+Le code original de ce dépôt public est sous licence [MIT](LICENSE). Conservez les mentions de droits d'auteur et d'attribution des dépendances compatibles. / Original code in this public repository is under the MIT licence. Retain copyright and attribution notices of compatible dependencies.
+
+</details>
