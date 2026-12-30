@@ -104,6 +104,8 @@ Vue d'ensemble, dans l'ordre de priorité du programme [#22](https://github.com/
 | 2 | [#20 Inventaire des dépendances et licences](https://github.com/suvorovpravda/Forge-3967-Labs/issues/20) | Débutant, sécurité / Beginner, security | Proposée, non implémentée / Proposed, not implemented |
 | 3 | [#21 Intégrité de lots de fichiers fictifs](https://github.com/suvorovpravda/Forge-3967-Labs/issues/21) | Python, QA | Proposée, non implémentée / Proposed, not implemented |
 
+**État du 30 décembre / 30 December status.** Sept missions techniques + un ticket de coordination restent ouverts ; la PR #19 reste candidate en brouillon, non fusionnée. Correction du traitement d'échec [rustup](https://github.com/suvorovpravda/Forge-3967-Labs/pull/19#issuecomment-8180895360) et reproduction navigateur indépendante attendues. Les contributions et reproductions ciblées des tickets ouverts restent bienvenues. / Seven technical missions plus one coordination issue remain open; PR #19 is still a draft candidate, not merged. Rustup failure handling and independent browser reproduction are pending. Focused contributions and reproductions remain welcome.
+
 **Missions terminées / Completed:** #1 moteur Rust natif / native Rust engine, #2 vecteurs partagés / shared vectors, #4 validation et cas limites / validation and edge cases, #5 [guide contributeur bilingue / bilingual contributor guide](CONTRIBUTING.md) ([PR #16](https://github.com/suvorovpravda/Forge-3967-Labs/pull/16)), #6 contrat JSON / JSON contract.
 
 <details>

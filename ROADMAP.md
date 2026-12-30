@@ -68,6 +68,8 @@ Initial [Python CLI timing harness](bench/README.md) for #14 covers three fixed 
 
 ### Lecture des statuts / Status reading
 
+**Point au 30 décembre 2026 / Status as of 30 December 2026.** Huit issues ouvertes, dont le programme de coordination #22, et une PR en brouillon (#19). Le candidat WASM n'est pas fusionné : correction du traitement d'échec [rustup](https://github.com/suvorovpravda/Forge-3967-Labs/pull/19#issuecomment-8180895360) et reproduction navigateur indépendante attendues. / Eight open issues, including coordination programme #22, and one draft PR (#19). The WASM candidate is not merged: Rustup failure handling and independent browser reproduction are pending.
+
 | Élément / Item | Statut / Status | Preuve / Evidence |
 |---|---|---|
 | Socle Python, contrat JSON, vecteurs, guide bilingue | ✅ Fait | #6, #2, #5, [PR #16](https://github.com/suvorovpravda/Forge-3967-Labs/pull/16) |
