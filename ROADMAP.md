@@ -1,7 +1,7 @@
 <h1 align="center">OFFICINA · Feuille de route publique</h1>
 <p align="center"><strong>DES BRIQUES UTILES. DES PREUVES REPRODUCTIBLES.</strong><br>Useful components. Reproducible evidence.</p>
 <p align="center"><code>MIT</code> · <code>Local-first</code> · <code>100 % fictif / synthetic</code> · <code>FR / EN</code></p>
-<p align="center"><a href="README.md">README</a> · <a href="#programme-en-cours">Missions / Missions</a> · <a href="CONTRIBUTING.md">Contribuer / Contribute</a> · <a href="https://github.com/suvorovpravda/Forge-3967-Labs/issues">Issues</a></p>
+<p align="center"><a href="README.md">README</a> · <a href="https://github.com/suvorovpravda/FORUM">FORUM · vitrine publique</a> · <a href="#programme-en-cours">Missions / Missions</a> · <a href="CONTRIBUTING.md">Contribuer / Contribute</a> · <a href="https://github.com/suvorovpravda/Forge-3967-Labs/issues">Issues</a></p>
 
 ---
 
