@@ -1,4 +1,4 @@
-<h1 align="center">Ardoise Forge Labs</h1>
+<h1 align="center">OFFICINA · Ardoise &amp; Associés</h1>
 
 <p align="center"><strong>Construire. Moderniser. Pérenniser.</strong><br><strong>Build. Modernize. Sustain.</strong></p>
 
@@ -325,3 +325,9 @@ Les questions fréquentes sur la contribution, la confidentialité et la revue s
 ## ⚖️ Licence / License
 
 Tout le code original de ce dépôt est sous licence [MIT](LICENSE). Les contributions sont bienvenues en français et en anglais. / All original code in this repository is licensed under MIT. Contributions are welcome in French and English.
+
+## OFFICINA — identité du laboratoire public / Public laboratory identity
+
+**OFFICINA** est le nom de présentation du laboratoire public d'Ardoise & Associés, historiquement Ardoise Forge Labs. Le dépôt et ses URL, les licences, les références historiques, les interfaces et les preuves de contribution restent inchangés. Aucun droit de marque n'est revendiqué. / OFFICINA is the presentation name of the public laboratory; repository URLs, licenses, historical references, interfaces and contribution evidence remain unchanged.
+
+**État / Status — 31/12/2026 :** huit issues ouvertes, [PR #19](https://github.com/suvorovpravda/Forge-3967-Labs/pull/19) en brouillon, corrections et revue indépendante attendues. Pas de nouveau résultat annoncé depuis le dernier contrôle. / Eight open issues; PR #19 remains a draft pending corrections and independent review. No new result since the latest check.
