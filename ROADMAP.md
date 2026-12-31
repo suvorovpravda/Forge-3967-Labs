@@ -1,6 +1,6 @@
 <h1 align="center">Feuille de route publique / Public roadmap</h1>
 
-<p align="center"><strong>Ardoise Forge Labs</strong> · laboratoire public, local et hors ligne, sur données fictives<br>Public, local-first, offline laboratory using synthetic data</p>
+<p align="center"><strong>OFFICINA · Ardoise &amp; Associés</strong> · laboratoire public, local et hors ligne, sur données fictives<br>Public, local-first, offline laboratory using synthetic data</p>
 
 <p align="center">
   <a href="#légende">Légende</a> ·
@@ -189,3 +189,9 @@ Un problème impliquant des informations privées ou sensibles se signale par le
 Le code original de ce dépôt public est sous licence [MIT](LICENSE). Conservez les mentions de droits d'auteur et d'attribution des dépendances compatibles. / Original code in this public repository is under the MIT licence. Retain copyright and attribution notices of compatible dependencies.
 
 </details>
+
+## OFFICINA — identité du laboratoire public / Public laboratory identity
+
+**OFFICINA** est le nom de présentation du laboratoire public d'Ardoise & Associés, historiquement Ardoise Forge Labs. Le dépôt et ses URL, les licences, les références historiques, les interfaces et les preuves de contribution restent inchangés. Aucun droit de marque n'est revendiqué. / OFFICINA is the presentation name of the public laboratory; repository URLs, licenses, historical references, interfaces and contribution evidence remain unchanged.
+
+**État / Status — 31/12/2026 :** huit issues ouvertes, [PR #19](https://github.com/suvorovpravda/Forge-3967-Labs/pull/19) en brouillon, corrections et revue indépendante attendues. Pas de nouveau résultat annoncé depuis le dernier contrôle. / Eight open issues; PR #19 remains a draft pending corrections and independent review. No new result since the latest check.
