@@ -68,7 +68,7 @@ Initial [Python CLI timing harness](bench/README.md) for #14 covers three fixed 
 
 ### Lecture des statuts / Status reading
 
-**Point au 30 décembre 2026 / Status as of 30 December 2026.** Huit issues ouvertes, dont le programme de coordination #22, et une PR en brouillon (#19). Le candidat WASM n'est pas fusionné : correction du traitement d'échec [rustup](https://github.com/suvorovpravda/Forge-3967-Labs/pull/19#issuecomment-8180895360) et reproduction navigateur indépendante attendues. / Eight open issues, including coordination programme #22, and one draft PR (#19). The WASM candidate is not merged: Rustup failure handling and independent browser reproduction are pending.
+**Point au 31 décembre 2026 / Status as of 31 December 2026.** Huit issues ouvertes, dont le programme de coordination #22, et une PR en brouillon (#19). Le candidat WASM n'est pas fusionné : correction du traitement d'échec [rustup](https://github.com/suvorovpravda/Forge-3967-Labs/pull/19#issuecomment-8180895360) et reproduction navigateur indépendante attendues. / Eight open issues, including coordination programme #22, and one draft PR (#19). The WASM candidate is not merged: Rustup failure handling and independent browser reproduction are pending.
 
 | Élément / Item | Statut / Status | Preuve / Evidence |
 |---|---|---|
@@ -124,6 +124,8 @@ Résultats attendus des exemples de budget : voir le tableau du [guide de contri
 <a id="programme-actuel"></a>
 
 ## 📋 Programme actuel / Current contribution programme
+
+La revue [#19](https://github.com/suvorovpravda/Forge-3967-Labs/pull/19#issuecomment-8163371313) confirme une contre-recette Node/WASM indépendante sur 212 cas et 15 limites ABI. Le navigateur réel indépendant et le correctif de harnais restent à qualifier ; aucune fusion. / Review #19 confirms independent Node/WASM replay of 212 cases and 15 ABI boundaries. Independent real-browser review and the harness correction remain pending; no merge.
 
 - [#22 seven coordinated missions / sept missions coordonnées](https://github.com/suvorovpravda/Forge-3967-Labs/issues/22): start with independent reproduction, accessible UI and offline WASM qualification; next, performance and document-evidence review.
 - [ ] [#20 local dependency and licence inventory](https://github.com/suvorovpravda/Forge-3967-Labs/issues/20), proposed documentation/security sandbox with fictional fixtures, no automatic downloads.
