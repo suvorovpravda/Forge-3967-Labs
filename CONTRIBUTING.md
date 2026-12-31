@@ -1,9 +1,9 @@
 # Contribution guide / Guide de contribution
 
-French or English welcome. Keep changes small and explain the use case.
+French, English or Russian welcome. Keep changes small and explain the use case.
 Use synthetic or generated fixtures only. Do not paste real invoices, names, keys, private network details, or files from an employer or client. Do not import code or assets lacking redistribution rights.
 
-Les contributions en français ou en anglais sont bienvenues. Limitez la taille des modifications et expliquez le cas d'usage.
+Les contributions en français, en anglais ou en russe sont bienvenues. Limitez la taille des modifications et expliquez le cas d'usage.
 Utilisez uniquement des données de test fictives ou générées. Ne publiez pas de vraies factures, de noms, de clés, de détails de réseaux privés ni de fichiers provenant d'un employeur ou d'un client. N'importez pas de code ni de ressources sans droit de redistribution.
 
 ## Fork workflow / Travailler depuis un fork
@@ -85,3 +85,32 @@ Les revues indépendantes et les reproductions de bugs sont bienvenues. Aucun tr
   Les tests doivent couvrir les limites, les états invalides et les résultats attendus, pas seulement les cas nominaux.
 - Document test limitations; a UI mockup is not production proof.
   Documentez les limites des tests ; une maquette d'interface ne prouve pas l'aptitude à la production.
+
+
+<a id="ru"></a>
+## Руководство по участию — русский
+
+Мы приветствуем вклад на французском, английском или русском. Изменения должны быть небольшими; объясняйте сценарий применения. Используйте исключительно синтетические или сгенерированные тестовые данные. Не публикуйте реальные счета, имена, ключи, сведения о частных сетях, файлы работодателей или клиентов. Не добавляйте код и ресурсы, на распространение которых у вас нет прав.
+
+### Работа с форком
+
+1. Создайте форк публичного репозитория GitHub. Согласуйте объём задачи в соответствующем issue до начала работы.
+2. Используйте актуальный Git (не ниже 2.30 для репозитория SHA-256). Замените `YOUR-USERNAME` именем владельца форка. Выполните команды клонирования, создания ветки и проверки формата объектов из раздела выше. Формат должен быть `sha256`, а короткий статус свежего репозитория — пустым. Для клонирования нужен доступ к форку; последующие проверки Python могут выполняться автономно.
+3. Из корня репозитория выполните локальные проверки Python, перечисленные выше. При изменении поведения добавьте регрессионные тесты, которые до исправления завершаются ошибкой.
+4. При необходимости обновите README/ROADMAP. В PR укажите мотивацию, объём, выполненные тесты, ограничения, изменения зависимостей и лицензий; приведите фактические версии Git/Python, команды, ожидаемые и полученные результаты, а также невыполненные проверки.
+5. Вклад осуществляется на условиях MIT; сохраняйте авторство и уведомления о совместимых зависимостях. Предлагайте только собственную работу, которую вправе передавать.
+
+### Локальные проверки Python
+
+Эталонная лаборатория использует только стандартную библиотеку Python 3. Установка пакетов, учётная запись, секреты и внешний сервис не нужны. Используйте предоставленный синтетический fixture, а не реальные финансовые данные. Выполните команды из раздела Local Python checks выше без изменения синтаксиса. Тесты должны пройти. Каждая команда расчёта выдаёт JSON с отдельной группой по валюте. Сравните поля `known_total_minor` и `complete` с таблицей выше; CHF содержит также `unknown_monthly: 1` для обоих сроков. Сумма CHF неполна, поскольку размер ежемесячного платежа неизвестен, а не равен нулю. Все суммы представлены целыми числами в минимальных денежных единицах; EUR и CHF нельзя складывать. Это вымышленный учебный пример, а не коммерческое предложение и не финансовая услуга. См. [контракт JSON](schemas/README.md).
+
+В [README](README.md) описаны необязательные проверки соответствия CLI по исходным байтам с синтетическими данными. Нативная реализация Rust — отдельный необязательный путь с зафиксированными инструментами и зависимостями ([руководство](rust/README.md)); её сборка не требуется для проверок Python. Проверка WASM выполняется отдельно, см. [дорожную карту](ROADMAP.md). Успех тестов Python сам по себе не доказывает соответствие Rust, WASM или разных платформ.
+
+Мы приветствуем независимую проверку и воспроизведение ошибок. Оплата, права доступа, принадлежность к команде и слияние изменений не гарантируются. Вопросы безопасности, связанные с закрытой или чувствительной информацией, сообщайте через официальный сайт, не публикуйте их в открытых issue.
+
+### Критерии проверки
+
+- Сохранять минимальные денежные единицы, разделение валют и отличие известных значений от неизвестных.
+- Лаборатория не требует внешних вызовов, отслеживания или скрытого сетевого доступа.
+- Проверять граничные условия, недопустимые состояния и ожидаемые результаты, а не только успешные сценарии.
+- Документировать ограничения; макет интерфейса не подтверждает готовность к эксплуатации.
