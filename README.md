@@ -12,6 +12,7 @@
   <a href="#premiers-pas">Premiers pas</a> ·
   <a href="#laboratoires">Laboratoires</a> ·
   <a href="#revue-et-règles">Revue</a> ·
+  <a href="https://github.com/suvorovpravda/FORUM">FORUM · vitrine publique</a> ·
   <a href="ROADMAP.md">Feuille de route</a> ·
   <a href="CONTRIBUTING.md">Guide</a>
 </p>
