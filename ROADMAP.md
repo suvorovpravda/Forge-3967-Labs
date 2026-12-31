@@ -1,3 +1,47 @@
+<h1 align="center">OFFICINA · Feuille de route publique</h1>
+<p align="center"><strong>DES BRIQUES UTILES. DES PREUVES REPRODUCTIBLES.</strong><br>Useful components. Reproducible evidence.</p>
+<p align="center"><code>MIT</code> · <code>Local-first</code> · <code>100 % fictif / synthetic</code> · <code>FR / EN</code></p>
+<p align="center"><a href="README.md">README</a> · <a href="#programme-en-cours">Missions / Missions</a> · <a href="CONTRIBUTING.md">Contribuer / Contribute</a> · <a href="https://github.com/suvorovpravda/Forge-3967-Labs/issues">Issues</a></p>
+
+---
+
+## 🧭 Vue d'ensemble / At a glance
+
+**31 décembre 2026.** OFFICINA est le laboratoire public autonome d'Ardoise & Associés. / OFFICINA is the independent public lab of Ardoise & Associés.
+
+```mermaid
+flowchart LR
+  A["Socle Rust & Python<br/>✓ vérifié"] --> B["WASM & plateformes<br/>qualification"]
+  B --> C["Mesures & preuves<br/>extensions"]
+  C --> D["Nouveaux labs<br/>missions ouvertes"]
+  classDef done fill:#238636,color:#fff,stroke:#14532d
+  classDef next fill:#b91f35,color:#fff,stroke:#24292f
+  class A done
+  class B next
+```
+
+<a id="programme-en-cours"></a>
+
+## 🚀 Programme en cours / Open programme
+
+| Priorité | Mission / Mission | Statut / Status |
+| :---: | :--- | :--- |
+| P1 | [#7 · Reproduire / Reproduce](https://github.com/suvorovpravda/Forge-3967-Labs/issues/7) | Windows/macOS : résultats indépendants attendus |
+| P1 | [#3 · Interface mobile accessible](https://github.com/suvorovpravda/Forge-3967-Labs/issues/3) | Ouvert / Open |
+| P1 | [#11 · WASM offline](https://github.com/suvorovpravda/Forge-3967-Labs/issues/11) | [#19](https://github.com/suvorovpravda/Forge-3967-Labs/pull/19) draft, à corriger |
+| P2 | [#14 · Mesure / Measurement](https://github.com/suvorovpravda/Forge-3967-Labs/issues/14), [#15 · Preuves / Evidence](https://github.com/suvorovpravda/Forge-3967-Labs/issues/15) | Premières tranches intégrées / First slices merged |
+| P2 | [#20 · Dépendances & licences](https://github.com/suvorovpravda/Forge-3967-Labs/issues/20) | Proposé / Proposed |
+| P3 | [#21 · Intégrité de fichiers](https://github.com/suvorovpravda/Forge-3967-Labs/issues/21) | Proposé / Proposed |
+
+**Commencer / Start here :** choisir une mission, commenter le ticket, développer hors ligne avec données fictives, fournir les résultats et les limites. / Choose a mission, coordinate in its issue, work offline with synthetic data, provide results and limitations. [Programme #22](https://github.com/suvorovpravda/Forge-3967-Labs/issues/22).
+
+> **État mesuré / Verified status:** eight open issues including coordination, one draft PR #19; 212 independent WASM checks and 15 ABI boundaries reported, browser reproduction and Rustup error handling still pending. No unreviewed merge.
+
+## 📚 Détails et preuves / Detailed evidence
+
+<details>
+<summary><strong>Déplier la feuille de route complète / Expand detailed historical roadmap</strong></summary>
+
 <h1 align="center">Feuille de route publique / Public roadmap</h1>
 
 <p align="center"><strong>OFFICINA · Ardoise &amp; Associés</strong> · laboratoire public, local et hors ligne, sur données fictives<br>Public, local-first, offline laboratory using synthetic data</p>
@@ -195,3 +239,6 @@ Le code original de ce dépôt public est sous licence [MIT](LICENSE). Conservez
 **OFFICINA** est le nom de présentation du laboratoire public d'Ardoise & Associés, historiquement Ardoise Forge Labs. Le dépôt et ses URL, les licences, les références historiques, les interfaces et les preuves de contribution restent inchangés. Aucun droit de marque n'est revendiqué. / OFFICINA is the presentation name of the public laboratory; repository URLs, licenses, historical references, interfaces and contribution evidence remain unchanged.
 
 **État / Status — 31/12/2026 :** huit issues ouvertes, [PR #19](https://github.com/suvorovpravda/Forge-3967-Labs/pull/19) en brouillon, corrections et revue indépendante attendues. Pas de nouveau résultat annoncé depuis le dernier contrôle. / Eight open issues; PR #19 remains a draft pending corrections and independent review. No new result since the latest check.
+
+
+</details>
