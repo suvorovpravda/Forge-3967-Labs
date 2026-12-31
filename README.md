@@ -1,9 +1,14 @@
+
+<p align="center"><strong>FR · EN · RU</strong> — <a href="LANGUAGES.md#fr">Français</a> · <a href="LANGUAGES.md#en">English</a> · <a href="LANGUAGES.md#ru">Русский</a></p>
+
+**FR :** laboratoire public, autonome et hors ligne. **EN:** independent public offline laboratory. **RU:** независимая публичная автономная лаборатория.
+
 <h1 align="center">OFFICINA · Ardoise &amp; Associés</h1>
 
 <p align="center"><strong>Construire. Moderniser. Pérenniser.</strong><br><strong>Build. Modernize. Sustain.</strong></p>
 
 <p align="center">
-  <code>🧪 Laboratoire public</code> · <code>📴 Local et hors ligne</code> · <code>🧾 Données 100 % fictives</code> · <code>🇫🇷 🇬🇧 FR / EN</code> · <code>⚖️ Licence MIT</code>
+  <code>🧪 Laboratoire public</code> · <code>📴 Local et hors ligne</code> · <code>🧾 Données 100 % fictives</code> · <code>🇫🇷 🇬🇧 🇷🇺 FR / EN / RU</code> · <code>⚖️ Licence MIT</code>
 </p>
 
 <p align="center">
