@@ -5,6 +5,8 @@
 > Source unique actualisée / Single current source / Единый актуальный источник.
 > Les états datés ci-dessous restent historiques. / Dated entries below remain historical. / Датированные записи ниже исторические.
 
+**[Organisation générale du groupe · Functional organization · Организация группы](https://github.com/suvorovpravda/FORUM/blob/main/ORGANISATION.md)**
+
 **FR :** laboratoire public, autonome et hors ligne. **EN:** independent public offline laboratory. **RU:** независимая публичная автономная лаборатория.
 
 <h1 align="center">OFFICINA · Ardoise &amp; Associés</h1>
