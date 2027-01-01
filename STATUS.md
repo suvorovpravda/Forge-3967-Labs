@@ -27,3 +27,8 @@ RU: исторические руководства [автономное изм
 FR : [inventaire des dépendances Rust](rust/DEPENDENCIES.fr.md) désormais disponible en FR/EN/RU. Onze versions et expressions SPDX, deux commandes et original inchangés ; aucun nouvel audit ni test.
 EN: [Rust dependency inventory](rust/DEPENDENCIES.md) now available in FR/EN/RU. Eleven versions and SPDX expressions, two commands and original unchanged; no new audit or test.
 RU: [перечень зависимостей Rust](rust/DEPENDENCIES.ru.md) доступен на FR/EN/RU. Одиннадцать версий и выражений SPDX, две команды и оригинал неизменны; нового аудита или теста нет.
+
+## 18h30 Paris — Feuille de route / Roadmap / Дорожная карта
+FR : [feuille de route OFFICINA](ROADMAP.md) désormais disponible intégralement en [russe](ROADMAP.ru.md), avec les sept missions, les preuves historiques, les commandes et les liens préservés. Original FR/EN intact, [index des langues](LANGUAGES.md) actualisé. Aucun nouveau test, résultat de contribution ni fusion.
+EN: the [OFFICINA roadmap](ROADMAP.md) is now available in full in [Russian](ROADMAP.ru.md), preserving the seven missions, historical evidence, commands and links. FR/EN original unchanged, [language index](LANGUAGES.md) updated. No new test, contribution result or merge.
+RU: [дорожная карта OFFICINA](ROADMAP.md) полностью доступна [на русском языке](ROADMAP.ru.md); семь задач, исторические доказательства, команды и ссылки сохранены. Оригинал FR/EN неизменён, [указатель языков](LANGUAGES.md) обновлён. Новых тестов, результатов вкладов или слияний нет.
