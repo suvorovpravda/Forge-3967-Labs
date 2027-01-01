@@ -1,5 +1,7 @@
 # Native Rust budget lab
 
+[Français](README.fr.md) · English · [Русский](README.ru.md)
+
 An independent native Rust implementation of the repository's synthetic budget reference, following the public JSON contract and shared test vectors.
 
 The Python reference remains unchanged.
