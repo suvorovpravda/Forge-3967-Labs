@@ -1,10 +1,8 @@
 
 <p align="center"><strong>FR · EN · RU</strong> — <a href="LANGUAGES.md#fr">Français</a> · <a href="LANGUAGES.md#en">English</a> · <a href="LANGUAGES.md#ru">Русский</a></p>
 
-> **État courant / Current status / Текущее состояние · 2027-01-01.** [FR / EN / RU](STATUS.md)
-> FR : 8 issues ouvertes ; PR #19 brouillon, aucune nouvelle fusion.
-> EN: 8 open issues; PR #19 draft, no new merge.
-> RU: 8 открытых задач; PR #19 черновик, новых объединений нет.
+> **État courant / Current status / Текущее состояние.** [FR / EN / RU](STATUS.md)
+> Source unique actualisée / Single current source / Единый актуальный источник.
 > Les états datés ci-dessous restent historiques. / Dated entries below remain historical. / Датированные записи ниже исторические.
 
 **FR :** laboratoire public, autonome et hors ligne. **EN:** independent public offline laboratory. **RU:** независимая публичная автономная лаборатория.
