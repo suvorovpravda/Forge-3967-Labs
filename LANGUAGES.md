@@ -35,3 +35,4 @@ Independent public MIT laboratory using synthetic, offline data. Bounded mission
 |---|---|---|---|
 | Mesure CLI hors ligne / Offline CLI timing / Автономное измерение CLI | [FR](bench/README.fr.md) | [EN](bench/README.md) | [RU](bench/README.ru.md) |
 | Preuves documentaires synthétiques / Synthetic document evidence / Синтетические документальные доказательства | [FR](labs/document-evidence/README.fr.md) | [EN](labs/document-evidence/README.md) | [RU](labs/document-evidence/README.ru.md) |
+| Dépendances Rust / Rust dependencies / Зависимости Rust | [FR](rust/DEPENDENCIES.fr.md) | [EN](rust/DEPENDENCIES.md) | [RU](rust/DEPENDENCIES.ru.md) |
