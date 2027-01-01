@@ -37,3 +37,8 @@ RU: [дорожная карта OFFICINA](ROADMAP.md) полностью дос
 FR : le [README OFFICINA](README.md) est désormais disponible intégralement en [russe](README.ru.md), avec les sept missions, les liens, les identifiants et les blocs de code préservés. La relecture a précisé le sens des obligations de test et de réseau. Original FR/EN intact ; aucun nouveau test moteur ni fusion.
 EN: the [OFFICINA README](README.md) is now available in full in [Russian](README.ru.md), preserving the seven missions, links, identifiers and code blocks. Review clarified the testing and network requirements. The FR/EN original is unchanged; no new engine test or merge.
 RU: [README OFFICINA](README.md) теперь полностью доступен [на русском языке](README.ru.md); семь задач, ссылки, идентификаторы и блоки кода сохранены. При проверке уточнены требования к тестам и сети. Оригинал FR/EN неизменён; новых тестов движка или слияний нет.
+
+## 21h00 Paris — Navigation des guides / Guide navigation / Навигация руководств
+FR : l'[index des langues](LANGUAGES.md) relie maintenant les guides Rust et JSON existants en FR/EN/RU. Six liens vérifiés ; sources et traductions préservées, aucun nouveau test ou traduction annoncé.
+EN: the [language index](LANGUAGES.md) now links the existing Rust and JSON guides in FR/EN/RU. Six verified links; sources and translations preserved, no new test or translation claimed.
+RU: [указатель языков](LANGUAGES.md) теперь содержит ссылки на существующие руководства Rust и JSON на FR/EN/RU. Шесть ссылок проверены; оригиналы и переводы сохранены, новых тестов или переводов не заявлено.
