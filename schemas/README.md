@@ -1,5 +1,7 @@
 # JSON contract / Contrat JSON
 
+Français / English · [Русский](README.ru.md)
+
 The two Draft 2020-12 schemas use local references only. [Input](input.schema.json) describes the fixture file (an array, not a wrapper object). The CLI option `--years` is separate: 1 (default) or 3. [Output](output.schema.json) describes the JSON written on success. These schemas do not replace the strict parser or define a financial service.
 
 Les deux schémas Draft 2020-12 utilisent uniquement des références locales. [Entrée](input.schema.json) décrit le fichier (un tableau, sans objet enveloppe). L'option CLI `--years` est séparée : 1 (par défaut) ou 3. [Sortie](output.schema.json) décrit le JSON produit en cas de succès. Les schémas ne remplacent pas le parseur strict et ne définissent pas un service financier.
