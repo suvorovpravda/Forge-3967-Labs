@@ -11,3 +11,8 @@ Eight public issues: seven engineering missions and [#22 coordination](https://g
 FR : guides [Rust](rust/README.md) et [JSON](schemas/README.md) maintenant disponibles en FR/EN/RU, versions relues et commandes intactes. Pas de nouveau test moteur ni fusion.
 EN: [Rust](rust/README.md) and [JSON](schemas/README.md) guides now available in FR/EN/RU, read back with commands unchanged. No new engine test or merge.
 RU: руководства [Rust](rust/README.md) и [JSON](schemas/README.md) доступны на FR/EN/RU, переводы перечитаны, команды сохранены. Новых тестов движка или объединений нет.
+
+## 07h00 Paris — Documentation / Документация
+FR : les guides historiques [mesure CLI hors ligne](bench/README.fr.md) et [preuves documentaires synthétiques](labs/document-evidence/README.fr.md) sont disponibles en FR/EN/RU via [l'index](LANGUAGES.md). Quatre traductions, originaux et commandes inchangés. Aucun nouveau test, mesure ou fusion.
+EN: the historical [offline CLI timing](bench/README.md) and [synthetic document evidence](labs/document-evidence/README.md) guides are available in FR/EN/RU via the [index](LANGUAGES.md). Four translations, originals and commands unchanged. No new test, measurement or merge.
+RU: исторические руководства [автономное измерение CLI](bench/README.ru.md) и [синтетические документальные доказательства](labs/document-evidence/README.ru.md) доступны на FR/EN/RU через [указатель](LANGUAGES.md). Четыре перевода, оригиналы и команды неизменны. Новых тестов, измерений или объединений нет.
