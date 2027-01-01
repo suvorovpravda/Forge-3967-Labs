@@ -36,3 +36,5 @@ Independent public MIT laboratory using synthetic, offline data. Bounded mission
 | Dépendances Rust / Rust dependencies / Зависимости Rust | [FR](rust/DEPENDENCIES.fr.md) | [EN](rust/DEPENDENCIES.md) | [RU](rust/DEPENDENCIES.ru.md) |
 | Feuille de route / Roadmap / Дорожная карта | [FR](ROADMAP.md) | [EN](ROADMAP.md) | [RU](ROADMAP.ru.md) |
 | Présentation complète / Full README / Полное описание | [FR](README.md) | [EN](README.md) | [RU](README.ru.md) |
+| Laboratoire natif Rust / Native Rust lab / Нативная лаборатория Rust | [FR](rust/README.fr.md) | [EN](rust/README.md) | [RU](rust/README.ru.md) |
+| Contrat JSON / JSON contract / Контракт JSON | [FR](schemas/README.md) | [EN](schemas/README.md) | [RU](schemas/README.ru.md) |
