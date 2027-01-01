@@ -1,5 +1,11 @@
 # OFFICINA — FR · EN · RU
 
+> **État courant / Current status / Текущее состояние · 2027-01-01.** [FR / EN / RU](STATUS.md)
+> FR : 8 issues ouvertes ; PR #19 brouillon, aucune nouvelle fusion.
+> EN: 8 open issues; PR #19 draft, no new merge.
+> RU: 8 открытых задач; PR #19 черновик, новых объединений нет.
+> Les états datés ci-dessous restent historiques. / Dated entries below remain historical. / Датированные записи ниже исторические.
+
 [Français](#fr) · [English](#en) · [Русский](#ru)
 
 <a id="fr"></a>
