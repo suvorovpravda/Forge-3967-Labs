@@ -16,3 +16,8 @@ RU: руководства [Rust](rust/README.md) и [JSON](schemas/README.md) �
 FR : les guides historiques [mesure CLI hors ligne](bench/README.fr.md) et [preuves documentaires synthétiques](labs/document-evidence/README.fr.md) sont disponibles en FR/EN/RU via [l'index](LANGUAGES.md). Quatre traductions, originaux et commandes inchangés. Aucun nouveau test, mesure ou fusion.
 EN: the historical [offline CLI timing](bench/README.md) and [synthetic document evidence](labs/document-evidence/README.md) guides are available in FR/EN/RU via the [index](LANGUAGES.md). Four translations, originals and commands unchanged. No new test, measurement or merge.
 RU: исторические руководства [автономное измерение CLI](bench/README.ru.md) и [синтетические документальные доказательства](labs/document-evidence/README.ru.md) доступны на FR/EN/RU через [указатель](LANGUAGES.md). Четыре перевода, оригиналы и команды неизменны. Новых тестов, измерений или объединений нет.
+
+## 08h00 Paris — Dépendances / Dependencies / Зависимости
+FR : [inventaire des dépendances Rust](rust/DEPENDENCIES.fr.md) désormais disponible en FR/EN/RU. Onze versions et expressions SPDX, deux commandes et original inchangés ; aucun nouvel audit ni test.
+EN: [Rust dependency inventory](rust/DEPENDENCIES.md) now available in FR/EN/RU. Eleven versions and SPDX expressions, two commands and original unchanged; no new audit or test.
+RU: [перечень зависимостей Rust](rust/DEPENDENCIES.ru.md) доступен на FR/EN/RU. Одиннадцать версий и выражений SPDX, две команды и оригинал неизменны; нового аудита или теста нет.
