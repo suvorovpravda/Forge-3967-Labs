@@ -35,3 +35,4 @@ Independent public MIT laboratory using synthetic, offline data. Bounded mission
 | Preuves documentaires synthétiques / Synthetic document evidence / Синтетические документальные доказательства | [FR](labs/document-evidence/README.fr.md) | [EN](labs/document-evidence/README.md) | [RU](labs/document-evidence/README.ru.md) |
 | Dépendances Rust / Rust dependencies / Зависимости Rust | [FR](rust/DEPENDENCIES.fr.md) | [EN](rust/DEPENDENCIES.md) | [RU](rust/DEPENDENCIES.ru.md) |
 | Feuille de route / Roadmap / Дорожная карта | [FR](ROADMAP.md) | [EN](ROADMAP.md) | [RU](ROADMAP.ru.md) |
+| Présentation complète / Full README / Полное описание | [FR](README.md) | [EN](README.md) | [RU](README.ru.md) |
