@@ -42,3 +42,8 @@ RU: [README OFFICINA](README.md) теперь полностью доступе�
 FR : l'[index des langues](LANGUAGES.md) relie maintenant les guides Rust et JSON existants en FR/EN/RU. Six liens vérifiés ; sources et traductions préservées, aucun nouveau test ou traduction annoncé.
 EN: the [language index](LANGUAGES.md) now links the existing Rust and JSON guides in FR/EN/RU. Six verified links; sources and translations preserved, no new test or translation claimed.
 RU: [указатель языков](LANGUAGES.md) теперь содержит ссылки на существующие руководства Rust и JSON на FR/EN/RU. Шесть ссылок проверены; оригиналы и переводы сохранены, новых тестов или переводов не заявлено.
+
+## 2027-01-02 — Discipline de validation / Validation discipline / Правила проверки
+FR : distinguer lecture d'une source, résultat documentaire, test indépendant et intégration. Un essai local de lecture de tâche a livré un résultat vérifié ; cela ne valide ni une chaîne autonome ni un nouveau changement du dépôt OFFICINA. Les rapports d'activité doivent refléter les preuves observées, sans données privées.
+EN: distinguish source reading, documentary output, independent testing, and integration. A local task-reading trial produced a verified result; this does not establish an autonomous pipeline or a new OFFICINA repository change. Activity reports must reflect observed evidence without private data.
+RU: различать чтение источника, документальный результат, независимое испытание и интеграцию. Локальная проверка чтения задачи дала подтверждённый результат; это не доказывает автономную цепочку или новое изменение OFFICINA. Отчёты отражают наблюдаемые доказательства без закрытых данных.
